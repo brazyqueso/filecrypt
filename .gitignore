@@ -1,0 +1,5 @@
+filecrypt
+filecrypt.exe
+*.o
+*.fc
+*.deb
